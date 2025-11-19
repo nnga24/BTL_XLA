@@ -299,7 +299,7 @@ while running:
                 pygame.display.flip()
                 try:
                     predtxt = predict_digit_from_canvas(canvas_left)
-                    result_left = "SỐ: " + predtxt
+                    result_left = "Số dự doán là: " + predtxt
                 except Exception as e:
                     result_left = "Error: " + str(e)
 
@@ -308,7 +308,7 @@ while running:
                 pygame.display.flip()
                 try:
                     predtxt = predict_shape_from_canvas(canvas_right)
-                    result_right = "HÌNH: " + predtxt
+                    result_right = "Hình dự đoán là: " + predtxt
                 except Exception as e:
                     result_right = "Error: " + str(e)
 
@@ -408,7 +408,7 @@ while running:
     # buttons row
     draw_button(btn_left_predict, "Dự đoán số", (102, 204, 153), color_text=(0,0,0))
     draw_button(btn_left_upload, "Upload", (255,255,255), color_text=(10,60,120))
-    draw_button(btn_right_predict, "Dự đoán hình", (32,123,220), color_text=(255,255,255))
+    draw_button(btn_right_predict, "Dự đoán hình", (102, 204, 153), color_text=(0,0,0))
     draw_button(btn_right_upload, "Upload", (255,255,255), color_text=(10,60,120))
 
     # Clear button below

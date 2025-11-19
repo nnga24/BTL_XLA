@@ -3,8 +3,8 @@ import shutil
 import random
 
 # đường dẫn dataset four-shapes sau khi giải nén
-SOURCE_DIR = "shapes"
-TARGET_DIR = "datasets/shapes"
+SOURCE_DIR = "../shapes"
+TARGET_DIR = "../datasets/shapes"
 
 CLASSES = ["circle", "square"]   # chỉ lấy 2 lớp này
 
